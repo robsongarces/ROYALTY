@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royalty Vendas Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>👑 Royalty Vendas Pro</h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Total Vendido</h3>
+            <h2 id="totalVendido">R$ 0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Lucro Total</h3>
+            <h2 id="lucroTotal">R$ 0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Vendas Shopee</h3>
+            <h2 id="totalShopee">R$ 0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Pedidos</h3>
+            <h2 id="totalPedidos">0</h2>
+        </div>
+
+    </div>
+
+    <div class="cadastro">
+
+        <h2>Novo Pedido</h2>
+
+        <input type="text" id="pedido" placeholder="Número do pedido">
+
+        <input type="text" id="produto" placeholder="Produto">
+
+        <input type="text" id="cliente" placeholder="Cliente">
+
+        <input type="number" id="custo" placeholder="Custo">
+
+        <input type="number" id="venda" placeholder="Valor da venda">
+
+        <input type="file" id="fotoCaixa" accept="image/*">
+
+        <select id="plataforma">
+            <option>Shopee</option>
+            <option>Instagram</option>
+            <option>Facebook</option>
+            <option>WhatsApp</option>
+        </select>
+
+        <select id="status">
+            <option>Aguardando envio</option>
+            <option>Enviado</option>
+            <option>Entregue</option>
+        </select>
+
+        <button onclick="adicionarPedido()">
+            Cadastrar
+        </button>
+
+    </div>
+
+    <h2>Pesquisar</h2>
+
+    <input type="text" id="pesquisa" placeholder="Buscar produto, cliente ou pedido">
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Pedido</th>
+                <th>Produto</th>
+                <th>Cliente</th>
+                <th>Venda</th>
+                <th>Lucro</th>
+                <th>%</th>
+                <th>Plataforma</th>
+                <th>Status</th>
+                <th>Ação</th>
+            </tr>
+        </thead>
+
+        <tbody id="listaPedidos">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

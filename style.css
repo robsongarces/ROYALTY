@@ -1,0 +1,155 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#121212;
+    color:white;
+}
+
+.container{
+    width:90%;
+    max-width:1400px;
+    margin:auto;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    color:gold;
+    margin-bottom:30px;
+}
+
+h2{
+    margin-top:25px;
+    margin-bottom:15px;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-bottom:30px;
+}
+
+.card{
+    flex:1;
+    min-width:200px;
+    background:#1d1d1d;
+    border:2px solid gold;
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 0 15px rgba(255,215,0,.15);
+}
+
+.card h3{
+    margin-bottom:15px;
+}
+
+.card h2{
+    color:gold;
+}
+
+.cadastro{
+    background:#1d1d1d;
+    border-radius:20px;
+    padding:25px;
+    margin-bottom:30px;
+}
+
+input,
+select{
+    width:100%;
+    padding:15px;
+    margin-top:12px;
+    border-radius:12px;
+    border:2px solid gold;
+    background:#2b2b2b;
+    color:white;
+    font-size:15px;
+}
+
+input::placeholder{
+    color:#ccc;
+}
+
+input[type=file]{
+    background:#1d1d1d;
+}
+
+button{
+    width:100%;
+    padding:18px;
+    margin-top:20px;
+    background:gold;
+    border:none;
+    border-radius:15px;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#ffd900;
+    transform:scale(1.02);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    background:#1d1d1d;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+th{
+    background:gold;
+    color:black;
+    padding:15px;
+}
+
+td{
+    padding:15px;
+    text-align:center;
+    border-bottom:1px solid #333;
+}
+
+tr:hover{
+    background:#2a2a2a;
+}
+
+.excluir{
+    background:#ff4444;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.excluir:hover{
+    background:red;
+}
+
+#pesquisa{
+    margin-bottom:20px;
+}
+
+@media(max-width:900px){
+
+    .cards{
+        flex-direction:column;
+    }
+
+    table{
+        display:block;
+        overflow-x:auto;
+    }
+
+}
